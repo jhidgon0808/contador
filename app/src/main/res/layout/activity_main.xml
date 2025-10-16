@@ -1,0 +1,96 @@
+<?xml version="1.0" encoding="utf-8"?>
+
+<androidx.constraintlayout.motion.widget.MotionLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:id="@+id/main"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    app:layoutDescription="@xml/activity_main_scene"
+    tools:context=".MainActivity">
+
+    <LinearLayout
+        android:id="@+id/TODO"
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:gravity="center"
+        android:orientation="vertical">
+
+        <TextView
+            android:id="@+id/textView"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Contador:"
+            android:textSize="50sp"
+            tools:layout_editor_absoluteX="96dp"
+            tools:layout_editor_absoluteY="69dp"
+            android:layout_marginBottom="100sp"
+            />
+
+        <TextView
+        android:id="@+id/contador"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text=""
+        android:textSize="50sp"
+        tools:layout_editor_absoluteX="205dp"
+        tools:layout_editor_absoluteY="208dp"
+            android:layout_marginBottom="100sp"/>
+
+        <LinearLayout
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:gravity="center"
+            android:orientation="horizontal">
+
+            <Button
+                android:id="@+id/button3"
+                android:layout_width="93dp"
+                android:layout_height="96dp"
+                android:layout_marginRight="20dp"
+                android:onClick="decrecer"
+                android:text="-" />
+
+            <Button
+                android:id="@+id/button2"
+                android:text="+"
+                android:layout_width="94dp"
+                android:layout_height="97dp"
+                android:onClick="incrementa"
+                tools:layout_editor_absoluteX="57dp"
+                tools:layout_editor_absoluteY="372dp" />
+        </LinearLayout>
+
+        <Button
+            android:id="@+id/button"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:onClick="reset"
+            android:text="RESETEA"
+            tools:layout_editor_absoluteX="151dp"
+            tools:layout_editor_absoluteY="545dp" />
+
+        <CheckBox
+            android:id="@+id/checkvox"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="¿Negativos?" />
+
+        <EditText
+            android:id="@+id/numeros"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:ems="10"
+            android:inputType="text"
+            android:text="" />
+
+        <TextView
+            android:id="@+id/texto2"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="" />
+
+    </LinearLayout>
+
+
+</androidx.constraintlayout.motion.widget.MotionLayout>
